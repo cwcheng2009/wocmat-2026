@@ -1,0 +1,8 @@
+此資料夾為可直接發布於 GitHub Pages 的靜態網站。
+
+index.html：頁面內容。搜尋作品名稱可定位樂曲解說；《風情月思》的 blank-notes 區塊目前留白，可改成 <p>作曲家提供的解說</p>。
+style.css：響應式版型與列印樣式。
+content.json：曲目、曲長與作曲家資料的結構化備份；修改此檔不會自動改動 index.html，正式內容請同步更新。
+
+網站不需要安裝套件或建置；將 index.html 與 style.css 一起放在 GitHub Pages 的發布目錄即可。
+未含私人補助合約、聯絡資料與原始文件。
