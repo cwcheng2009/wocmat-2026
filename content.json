@@ -80,24 +80,73 @@
   "composers": [
     {
       "name": "黃志方",
-      "bio": "作品曾獲選受邀于歐、美、日、亞洲、中國大陸、中南美洲等國際音樂節演出，電聲作曲家與音樂科技研究人員，同時具有工程博士與作曲碩士，擅長音樂科技跨領域之研究與創作。師事吳丁連教授，電聲向Prof. Phil Winsor學習。作品在國內外獲獎與演出，如臺灣省交響樂團作曲比賽佳作、臺灣藝術教育館之全國藝術創意作品線上競賽音樂創意類比賽「特優」等。2004年獲選ACL亞洲作曲家聯盟大會暨音樂節代表臺灣于以色列演出；2004年「澎湖鄉土音樂創作甄選暨作品發表」以所創作之三樂章鋼琴組曲「菊島風情」獲得「首獎」，並擔任鋼琴獨奏演出。2006年在臺北國家音樂廳實驗劇場發表數件室內樂創作並指揮。作品曾獲選受邀於美國ICMC國際電聲會議、美國北德州大學\nCEMI實驗音樂與跨媒介中心、德國柏林Randspiele Zepernic 2011、科隆Alte\nFeuerwache 2011、義大利Musica Insieme Panicale 2012 現代音樂節作品、聯合國\nUNESCO國際作曲評議會發表等。現為開南大學健康產業管理學系專任教授，曾任國立交通大學聲音與音樂創意科技碩士學程與國立清華大學音樂系兼任副教授。任桃園新愛樂管弦樂團指揮，並榮獲2012年紐約OMI國際藝術家駐村Fellow。曾獲選2013年捷克國際暑期指揮大師班受教于Kirk Trevor大師與Donald Schleicher教授，指揮馬替奴愛樂管弦樂團演出Debussy, Brahms…等經典曲目，2015年獲邀擔任美國大邁阿密青年管弦樂團客席指揮頗受好評，2017年起擔任ICMC (International Computer Music Conference) 音樂、論文雙評委。"
+      "bio": "作品曾獲選受邀于歐、美、日、亞洲、中國大陸、中南美洲等國際音樂節演出，電聲作曲家與音樂科技研究人員，同時具有工程博士與作曲碩士，擅長音樂科技跨領域之研究與創作。師事吳丁連教授，電聲向Prof. Phil Winsor學習。作品在國內外獲獎與演出，如臺灣省交響樂團作曲比賽佳作、臺灣藝術教育館之全國藝術創意作品線上競賽音樂創意類比賽「特優」等。2004年獲選ACL亞洲作曲家聯盟大會暨音樂節代表臺灣于以色列演出；2004年「澎湖鄉土音樂創作甄選暨作品發表」以所創作之三樂章鋼琴組曲「菊島風情」獲得「首獎」，並擔任鋼琴獨奏演出。2006年在臺北國家音樂廳實驗劇場發表數件室內樂創作並指揮。作品曾獲選受邀於美國ICMC國際電聲會議、美國北德州大學\nCEMI實驗音樂與跨媒介中心、德國柏林Randspiele Zepernic 2011、科隆Alte\nFeuerwache 2011、義大利Musica Insieme Panicale 2012 現代音樂節作品、聯合國\nUNESCO國際作曲評議會發表等。現為開南大學健康產業管理學系專任教授，曾任國立交通大學聲音與音樂創意科技碩士學程與國立清華大學音樂系兼任副教授。任桃園新愛樂管弦樂團指揮，並榮獲2012年紐約OMI國際藝術家駐村Fellow。曾獲選2013年捷克國際暑期指揮大師班受教于Kirk Trevor大師與Donald Schleicher教授，指揮馬替奴愛樂管弦樂團演出Debussy, Brahms…等經典曲目，2015年獲邀擔任美國大邁阿密青年管弦樂團客席指揮頗受好評，2017年起擔任ICMC (International Computer Music Conference) 音樂、論文雙評委。",
+      "photo": "photos/chih-fang-huang.jpg",
+      "photo_credit": "開南大學教師頁",
+      "photo_source": "https://dhw.knu.edu.tw/p/405-1041-15233,c2405.php?Lang=zh-tw",
+      "links": [
+        {
+          "label": "官方介紹",
+          "url": "https://dhw.knu.edu.tw/p/405-1041-15233,c2405.php?Lang=zh-tw"
+        }
+      ]
     },
     {
       "name": "林芝良",
-      "bio": "作曲家林芝良，現任國立臺灣師範大學音樂系專案助理教授。她的創作以跨域研究為基礎，以聲音為主要的表達方式，將研究中的觀察與思考轉化為音樂作品。她從原聲樂器與演奏者的身體出發，探索動作、物件與聲音之間的關係，並依作品構想結合電聲、影像、劇場與燈光，發展各式展演形式。近年，她的研究與創作亦延伸至感測技術與人工智慧生成影像，探索身體動作、即時聲響與動態影像之間的互動。 \n林芝良的作品曾於亞洲、歐洲及美洲多地演出，包括台北國際現代音樂節、聲響藝術節、Ticino Musica Festival、ARCO、達姆施塔特音樂節及 MISE-EN Music Festival。她曾與 Ensemble Modern、ELISION、Instant Donné 等團隊合作。2022 年，其作品獲選代表臺灣參與國際作曲家廣播會議（IRC）。"
+      "bio": "作曲家林芝良，現任國立臺灣師範大學音樂系專案助理教授。她的創作以跨域研究為基礎，以聲音為主要的表達方式，將研究中的觀察與思考轉化為音樂作品。她從原聲樂器與演奏者的身體出發，探索動作、物件與聲音之間的關係，並依作品構想結合電聲、影像、劇場與燈光，發展各式展演形式。近年，她的研究與創作亦延伸至感測技術與人工智慧生成影像，探索身體動作、即時聲響與動態影像之間的互動。 \n林芝良的作品曾於亞洲、歐洲及美洲多地演出，包括台北國際現代音樂節、聲響藝術節、Ticino Musica Festival、ARCO、達姆施塔特音樂節及 MISE-EN Music Festival。她曾與 Ensemble Modern、ELISION、Instant Donné 等團隊合作。2022 年，其作品獲選代表臺灣參與國際作曲家廣播會議（IRC）。",
+      "photo": "photos/chih-liang-lin.jpg",
+      "photo_credit": "台南應用科技大學音樂系",
+      "photo_source": "https://music.tut.edu.tw/p/16-1074-6421.php?Lang=zh-tw",
+      "links": [
+        {
+          "label": "官方介紹",
+          "url": "https://www.ismt-ntnu.org/people"
+        }
+      ]
     },
     {
       "name": "林宜徵",
-      "bio": "視聽聯覺聲音畫家與作曲家她將自己的作品稱為「空間通感創作」（Spatial Synesthetic Compositions），以空間音訊技術將聲音精準地安置在聆聽者周圍，賦予聲音形狀、質地，甚至溫度。只透過聲音，音樂便成為可觸的存在，讓人不只聽見，也能看見、感覺到。\n林宜徵的創作探索沉浸式聲音、空間感知、科技與生態想像。她的創作實踐游走於原聲樂器、電聲、空間音訊與視聽媒體之間，特別關注聲音如何形塑空間、存在、記憶與夢境的感知經驗。\n林宜徵是一位作曲家與軟體工程師，專精於數位音樂與相關作曲領域。她於美國威斯康辛大學麥迪遜分校取得作曲博士學位，現為專職作曲家，並擔任國立臺灣師範大學兼任助理教授。\n她的創作實踐聚焦於視聽聯覺電聲音樂、3D 沉浸式電聲創作與混音，以及 Ambisonic \n多聲道投放技術的實務應用。她的作品探索聲音作為空間感知媒介的可能性，運用科技拓展音樂的邊界，並探討聲音、影像、空間、記憶、自然與想像之間的關係。\n她的電聲作品已於歐洲、亞洲、南北美洲與澳洲共 22 個國家、45 個城市展演，入選或發表於 58 個國際音樂節與活動。近年入選與展演紀錄包括 ACMC 2026（澳洲布里斯本）、ECHI ELETTROACUSTICI 2026 國際作曲比賽（入圍決賽，義大利明圖爾諾）、MUSLAB KARMA 2026（厄瓜多曼塔）、NOIS//E 2026 Festival and Symposium\n（義大利米蘭）、Ears Have Eyes（加拿大卡加利）、Planeta Complejo 展覽 2026（墨西哥墨西哥市）、ICMC（2026–2024、2022）、La Semaine du Son、Paysages \nComposés Festival 2025（法國格勒諾勃）、SICMF 2025（韓國首爾）、NYCEMF \n2026–2023、JIMLAC 2025、SEAMUS 2025（美國印第安納州西拉法葉）、REF \nResilience Festival 2024（義大利福賈）、Ars Electronica 2024（奧地利林茲）、\nIRCAM Forum 2024（法國巴黎）、ACMC 2024（澳洲雪梨與墨爾本）、MediSouP \n2024（賽普勒斯）、SiMN 2023（巴西）、MUSLAB 2023（厄瓜多）、MiRNArte \n2023（義大利威尼斯）、SICMF 2023（韓國首爾）、NIME 2023 Mixed Realities \nWorkshop（墨西哥）、Spatial Audio Conference 2023（英國）、NoiseFloor 2023（英國）、Earth Day Art Model 2023（美國印第安納大學）、MOXsonic Festival 2023、\nAtemporánea Festival 2022（阿根廷），以及 IRCAM Forum 2022（紐約）等。她的作品曾收錄於義大利 EMPIRICA RECORD、SiMN 2023，以及厄瓜多 MUSLAB \n2023 唱片製作計畫「PLANETA COMPLEJO」（由 Cero Records 發行）等專輯。作品亦入選由 Wilfried Agricola de Cologne 策展、新聯網藝術博物館製作的2024 人類世計畫（Anthropocene Project）。2024 年並入選 EMPIRICA RECORD——由 EMPIRICA \n與 MID SIDE APS 合作推動，致力於實驗古典、當代與電聲的計畫。"
+      "bio": "視聽聯覺聲音畫家與作曲家她將自己的作品稱為「空間通感創作」（Spatial Synesthetic Compositions），以空間音訊技術將聲音精準地安置在聆聽者周圍，賦予聲音形狀、質地，甚至溫度。只透過聲音，音樂便成為可觸的存在，讓人不只聽見，也能看見、感覺到。\n林宜徵的創作探索沉浸式聲音、空間感知、科技與生態想像。她的創作實踐游走於原聲樂器、電聲、空間音訊與視聽媒體之間，特別關注聲音如何形塑空間、存在、記憶與夢境的感知經驗。\n林宜徵是一位作曲家與軟體工程師，專精於數位音樂與相關作曲領域。她於美國威斯康辛大學麥迪遜分校取得作曲博士學位，現為專職作曲家，並擔任國立臺灣師範大學兼任助理教授。\n她的創作實踐聚焦於視聽聯覺電聲音樂、3D 沉浸式電聲創作與混音，以及 Ambisonic \n多聲道投放技術的實務應用。她的作品探索聲音作為空間感知媒介的可能性，運用科技拓展音樂的邊界，並探討聲音、影像、空間、記憶、自然與想像之間的關係。\n她的電聲作品已於歐洲、亞洲、南北美洲與澳洲共 22 個國家、45 個城市展演，入選或發表於 58 個國際音樂節與活動。近年入選與展演紀錄包括 ACMC 2026（澳洲布里斯本）、ECHI ELETTROACUSTICI 2026 國際作曲比賽（入圍決賽，義大利明圖爾諾）、MUSLAB KARMA 2026（厄瓜多曼塔）、NOIS//E 2026 Festival and Symposium\n（義大利米蘭）、Ears Have Eyes（加拿大卡加利）、Planeta Complejo 展覽 2026（墨西哥墨西哥市）、ICMC（2026–2024、2022）、La Semaine du Son、Paysages \nComposés Festival 2025（法國格勒諾勃）、SICMF 2025（韓國首爾）、NYCEMF \n2026–2023、JIMLAC 2025、SEAMUS 2025（美國印第安納州西拉法葉）、REF \nResilience Festival 2024（義大利福賈）、Ars Electronica 2024（奧地利林茲）、\nIRCAM Forum 2024（法國巴黎）、ACMC 2024（澳洲雪梨與墨爾本）、MediSouP \n2024（賽普勒斯）、SiMN 2023（巴西）、MUSLAB 2023（厄瓜多）、MiRNArte \n2023（義大利威尼斯）、SICMF 2023（韓國首爾）、NIME 2023 Mixed Realities \nWorkshop（墨西哥）、Spatial Audio Conference 2023（英國）、NoiseFloor 2023（英國）、Earth Day Art Model 2023（美國印第安納大學）、MOXsonic Festival 2023、\nAtemporánea Festival 2022（阿根廷），以及 IRCAM Forum 2022（紐約）等。她的作品曾收錄於義大利 EMPIRICA RECORD、SiMN 2023，以及厄瓜多 MUSLAB \n2023 唱片製作計畫「PLANETA COMPLEJO」（由 Cero Records 發行）等專輯。作品亦入選由 Wilfried Agricola de Cologne 策展、新聯網藝術博物館製作的2024 人類世計畫（Anthropocene Project）。2024 年並入選 EMPIRICA RECORD——由 EMPIRICA \n與 MID SIDE APS 合作推動，致力於實驗古典、當代與電聲的計畫。",
+      "photo": "photos/zoe-lin.jpg",
+      "photo_credit": "作曲家個人網站",
+      "photo_source": "https://www.zoelin.me/",
+      "links": [
+        {
+          "label": "個人網站",
+          "url": "https://www.zoelin.me/"
+        }
+      ]
     },
     {
       "name": "鄭建文",
       "bio": "鄭建文為美國北德州大學音樂藝術博士（主修作曲，並專精於電腦音樂）、國立交通大學音樂研究所理論作曲碩士。現任國立臺北科技大學互動設計系專任副教授。\n\n曾獲作曲獎項主要包括：Moonwhite Film Festival 國際電影節「最佳配樂獎」（2018）；國立台灣交響樂團委託創作徵曲比賽獲選(2013)；TMC(台灣音樂中心）國際作曲比賽優勝 (2012)；國立台灣交響樂團「建置音樂創作與行銷平台」徵曲比賽獲得第三名 (2011)；美國達拉斯交響樂團暨Voices of Change所主辦之「Russell Horn青年作曲比賽」首獎 (2007)、ICMC國際電腦音樂學會區域作曲獎 (Regional Composition Prize ) (2008)、教育部文藝創作獎（2003、2006、2009）、全國藝術創意作品線上競賽「音樂、音效創意類」優等獎（2007)、特優獎(2005、2006)、臺北打擊樂團「青年打擊樂作曲比賽」佳作（2005)、國家交響樂團「啟動台灣的聲音」管弦樂徵曲比賽獲選演出(2002)；新竹縣文化局「第四屆客家新曲獎」佳作(2000)等、捷克Musica Nova 電子音樂創作比賽「榮譽提名」(2011)。\n\n其電子音樂被收錄於各類國際性影音出版品中，諸如：國際電腦音樂學會（ICMA）2008 年年會作品選集CD；美國電子音樂學會(SEAMUS)首張影音DVD選集、2007年MIT Computer Music Journal 之DVD影音作品選集、SEAMUS 電子音樂創作比賽 Electroclip 決選作品集CD、西班牙Confluencias國際電子音樂創作比賽決選作品集CD。\n\n除了擅長器樂作曲與音樂理論之外，其主要研究與創作在於結合器樂演奏與互動科技，曾以「互動音樂」研究計畫獲得「教育部留學獎學金」百萬贊助（2005-2006）。2010年與台灣藝術大學「林珮淳數位藝術實驗室」合作之《Nexus II》互動多媒體舞蹈表演作品，獲選文建會「科技與表演藝術結合旗艦計畫」百萬補助。其音樂作品頻繁發表於國際間，亦使其自 2006 年起，多次獲得美國版權協會ASCAP Plus Award 獎助。2019 年出版《由音色塑形探套我近期之音樂創作》之當代音樂創作之音色音響相關研究之專書。",
-      "website": "https://cwcheng2009.blogspot.com/"
+      "website": "https://cwcheng2009.blogspot.com/",
+      "photo": "photos/chien-wen-cheng.jpg",
+      "photo_credit": "作曲家提供",
+      "photo_source": "",
+      "links": [
+        {
+          "label": "個人網站",
+          "url": "https://cwcheng2009.blogspot.com/"
+        }
+      ]
     },
     {
       "name": "陳欣蕾",
-      "bio": "陳欣蕾作曲家、現代音樂協會台北分會秘書長、電腦音樂學會理事、小草田室內樂團藝術總監、現為國立臺東大學音樂學系專任助理教授。\n\n\n於國立臺北藝術大學取得作曲學士學位，師從洪崇焜博士；辛辛那提大學音樂系取得理論作曲碩士、博士學位，師從Michael Fiday博士、Mara Helmuth教授、Joel Hoffman教授。\n\n\n《在最深的夜，我們歌唱......》曾獲世界豎琴大會多媒體與豎琴最佳作品；《源》（室內管絃樂團和錄音）文建會鼓勵創作作曲比賽入選；《沉》、《慯》、《慟》小提琴協奏曲贏得美國辛辛那提大學管弦樂作品比賽；《潮汐》（Ebb and Flow 給管弦樂）贏得美國ERM Media Next Master Work Award；《沉》小提琴協奏曲在福爾摩沙作曲大賽獲得三獎與觀眾獎。於2021年獲得國藝會藝文贊助出版AR音樂繪本《蘋果種子》。\n                                         \n作品在台北國家音樂廳、台北中山堂、辛辛那提Werner音樂廳、紐約卡內基音樂廳、北京國家大劇院、北京中山堂音樂廳、北京音樂廳、武漢琴台音樂廳、首爾三星戲劇院演出。\n    \n合作過國立台灣交響樂團、台北市立交響樂團、愛樂管弦樂團、新逸交響樂團、辛辛那提大學愛樂管弦樂團、保林格林大學交響樂團、喬治亞科技大學交響樂團、中央音樂學院管弦樂團、Café Momus辛辛那提大學現代音樂室內樂、台北愛樂合唱團、雨韻合唱團、希望之聲兒童合唱團、保加利亞MYX’D四重奏、史特拉第瓦弦樂四重奏、 香港羅曼四重奏、台灣藝心四重奏、德國玉四重奏、中國圓號團、基因三重奏。\n\n\n她近年創作活躍於國際舞台。受Kenneth Lin與Trip Cullman邀請，為舞台劇《Exclusion》創作音樂，並於2023年5至6月在Arena Stage（華盛頓特區）首演。以Clara Schumann鋼琴作品為主題之四樂章管弦樂曲，於2023年11月及2024年在美國辛辛那提演出，並於2025年受邀至馬來西亞吉隆坡演出。\n此外，由國藝會補助創作之四樂章琵琶獨奏曲《山海經》，經Cincinnati College-Conservatory of Music Orchestra與Cincinnati Cultural and Arts Exchange Association委託改編為協奏曲版本，預計於2027年演出。她亦為Vincent M. Lancisi舞台劇《Deceived – A Gaslight of a Thriller》創作音樂，並於2025年12月至2026年1月在巴爾的摩演出。\n近期並受國立臺灣交響樂團委託創作「交響臺灣2.0」，以臺灣美術為核心發展交響作品；同時亦獲朱宗慶打擊樂團與新竹木笛團委託創作新作，"
+      "bio": "陳欣蕾作曲家、現代音樂協會台北分會秘書長、電腦音樂學會理事、小草田室內樂團藝術總監、現為國立臺東大學音樂學系專任助理教授。\n\n\n於國立臺北藝術大學取得作曲學士學位，師從洪崇焜博士；辛辛那提大學音樂系取得理論作曲碩士、博士學位，師從Michael Fiday博士、Mara Helmuth教授、Joel Hoffman教授。\n\n\n《在最深的夜，我們歌唱......》曾獲世界豎琴大會多媒體與豎琴最佳作品；《源》（室內管絃樂團和錄音）文建會鼓勵創作作曲比賽入選；《沉》、《慯》、《慟》小提琴協奏曲贏得美國辛辛那提大學管弦樂作品比賽；《潮汐》（Ebb and Flow 給管弦樂）贏得美國ERM Media Next Master Work Award；《沉》小提琴協奏曲在福爾摩沙作曲大賽獲得三獎與觀眾獎。於2021年獲得國藝會藝文贊助出版AR音樂繪本《蘋果種子》。\n                                         \n作品在台北國家音樂廳、台北中山堂、辛辛那提Werner音樂廳、紐約卡內基音樂廳、北京國家大劇院、北京中山堂音樂廳、北京音樂廳、武漢琴台音樂廳、首爾三星戲劇院演出。\n    \n合作過國立台灣交響樂團、台北市立交響樂團、愛樂管弦樂團、新逸交響樂團、辛辛那提大學愛樂管弦樂團、保林格林大學交響樂團、喬治亞科技大學交響樂團、中央音樂學院管弦樂團、Café Momus辛辛那提大學現代音樂室內樂、台北愛樂合唱團、雨韻合唱團、希望之聲兒童合唱團、保加利亞MYX’D四重奏、史特拉第瓦弦樂四重奏、 香港羅曼四重奏、台灣藝心四重奏、德國玉四重奏、中國圓號團、基因三重奏。\n\n\n她近年創作活躍於國際舞台。受Kenneth Lin與Trip Cullman邀請，為舞台劇《Exclusion》創作音樂，並於2023年5至6月在Arena Stage（華盛頓特區）首演。以Clara Schumann鋼琴作品為主題之四樂章管弦樂曲，於2023年11月及2024年在美國辛辛那提演出，並於2025年受邀至馬來西亞吉隆坡演出。\n此外，由國藝會補助創作之四樂章琵琶獨奏曲《山海經》，經Cincinnati College-Conservatory of Music Orchestra與Cincinnati Cultural and Arts Exchange Association委託改編為協奏曲版本，預計於2027年演出。她亦為Vincent M. Lancisi舞台劇《Deceived – A Gaslight of a Thriller》創作音樂，並於2025年12月至2026年1月在巴爾的摩演出。\n近期並受國立臺灣交響樂團委託創作「交響臺灣2.0」，以臺灣美術為核心發展交響作品；同時亦獲朱宗慶打擊樂團與新竹木笛團委託創作新作，",
+      "photo": "photos/hsin-lei-chen.jpg",
+      "photo_credit": "國立臺東大學音樂學系",
+      "photo_source": "https://music.nttu.edu.tw/p/405-1027-166342,c1994.php?Lang=zh-tw",
+      "links": [
+        {
+          "label": "官方介紹",
+          "url": "https://music.nttu.edu.tw/p/405-1027-166342,c1994.php?Lang=zh-tw"
+        },
+        {
+          "label": "作品頻道",
+          "url": "https://www.youtube.com/@chenhsinlei"
+        }
+      ]
     }
   ]
 }
